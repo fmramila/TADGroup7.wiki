@@ -33,3 +33,7 @@ git commit -m"comentario" .
 **2.3 Subir los cambios al repositorio de Github global**
 
 git push origin nombreRama
+
+## 3. Bajar cambios hechos en master a tu repositorio local
+
+git pull https://github.com/fmramila/TADGroup7.git
