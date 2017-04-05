@@ -1,5 +1,3 @@
-# Comandos terminal
-
 Aquí dejo los comandos de git que usaremos:
  
 ## 1. Clonar el repositorio entero en nuestra máquina
